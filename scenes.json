@@ -1,0 +1,31 @@
+{
+  "styleSuffix": "cinematic macro product shot, dark graphite studio, cold rim light on brushed steel, shallow depth of field, slow controlled camera, photorealistic, no text, no logos",
+  "defaults": { "model": "kling-video/v2.1/pro/image-to-video", "duration": 5, "seed": 42, "aspects": ["16:9", "9:16"] },
+  "scenes": [
+    { "id": "hero_blade", "section": "hero", "kind": "frames", "frames": 90,
+      "reference": "assets/ref/hero_blade.jpg",
+      "prompt": "An industrial steel blade emerges from darkness and slowly rotates, a thin line of light travels along the razor edge" },
+    { "id": "raw_steel", "section": "process", "reference": "assets/ref/raw_steel.jpg",
+      "prompt": "Raw steel bar on a workshop table, dust particles in a light beam, slow push-in" },
+    { "id": "heat_treatment", "section": "process", "continueFrom": "raw_steel",
+      "prompt": "Steel blade glowing orange inside a furnace, heat shimmer, slow dolly out" },
+    { "id": "grinding", "section": "process", "continueFrom": "heat_treatment",
+      "prompt": "Precision grinding wheel shaping a long industrial blade, sparks flying in slow motion" },
+    { "id": "sharpening", "section": "process", "continueFrom": "grinding",
+      "prompt": "Close macro of an edge being sharpened, mirror finish appearing" },
+    { "id": "inspection", "section": "process", "continueFrom": "sharpening",
+      "prompt": "Precision caliper measuring a finished industrial blade under cool inspection light" },
+    { "id": "app_paper", "section": "segments", "reference": "assets/ref/circular_knife.jpg",
+      "prompt": "Industrial circular knife slicing through a paper roll in slow motion" },
+    { "id": "app_wood", "section": "segments", "reference": "assets/ref/chipper_knife.jpg",
+      "prompt": "Industrial chipper knife slicing through wood chips in slow motion" },
+    { "id": "app_plastic", "section": "segments", "reference": "assets/ref/circular_knife.jpg",
+      "prompt": "Industrial circular knife slicing through plastic film in slow motion" },
+    { "id": "prod_circular", "section": "products", "reference": "assets/ref/circular_knife.jpg", "duration": 4,
+      "prompt": "Circular industrial knife rotating slowly on a turntable, seamless loop" },
+    { "id": "prod_chipper", "section": "products", "reference": "assets/ref/chipper_knife.jpg", "duration": 4,
+      "prompt": "Long chipper knife rotating slowly on a turntable, seamless loop" },
+    { "id": "prod_guillotine", "section": "products", "reference": "assets/ref/guillotine_knife.jpg", "duration": 4,
+      "prompt": "Guillotine blade rotating slowly on a turntable, seamless loop" }
+  ]
+}

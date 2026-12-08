@@ -1,0 +1,9 @@
+node_modules
+.next
+.env*.local
+.env
+out/
+.cache/
+tsconfig.tsbuildinfo
+next-env.d.ts
+.swa
