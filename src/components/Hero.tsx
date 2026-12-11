@@ -22,8 +22,8 @@ export default function Hero() {
     <section ref={wrap} aria-labelledby="hero-t" className={reduced ? "relative h-[100svh]" : "relative h-[320vh]"}>
       <div className="sticky top-0 h-[100svh] overflow-hidden brushed">
         {scene?.frames
-          ? <ScrollFrames sceneId="hero_blade" progress={progress.current} className="absolute inset-0" alt="Lâmina industrial girando" />
-          : <ScrollVideo sceneId="hero_blade" progress={progress.current} preload="auto" className="absolute inset-0" alt="Lâmina industrial girando" />}
+          ? <ScrollFrames sceneId="hero_blade" progress={progress.current} className="absolute inset-0" alt="Faca serrilhada industrial girando" />
+          : <ScrollVideo sceneId="hero_blade" progress={progress.current} preload="auto" className="absolute inset-0" alt="Faca serrilhada industrial girando" />}
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/20 to-ink/60" />
         <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-end px-6 pb-12 pt-24 sm:pb-16 md:pb-24">
           <p className="mb-3 text-xs uppercase tracking-[.2em] sm:text-sm sm:tracking-[.3em] text-spark">Facas e lâminas industriais</p>

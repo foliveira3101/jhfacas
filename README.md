@@ -17,7 +17,7 @@ Sem vídeos, o site funciona com **placeholders** (lâmina SVG que gira com o sc
 - `tailwind.config.ts`: cor `spark` → cor da marca. Fotos de antes/depois em `BeforeAfter`.
 
 ## Pipeline de cenas
-1. Coloque fotos reais dos produtos em `assets/ref/` (nomes em `scenes.json`: `hero_blade.jpg`, `raw_steel.jpg`, `circular_knife.jpg`, `chipper_knife.jpg`, `guillotine_knife.jpg`).
+1. Coloque fotos reais dos produtos em `assets/ref/` (nomes em `scenes.json`: `serrated_full.jpg`, `serrated_detail.jpg`, `serrated_back.jpg` — faca serrilhada de corte de fita, referência dos produtos).
 2. Configure `HF_API_KEY_ID/SECRET` e um storage **público** (`STORAGE_DRIVER=vercel-blob` ou `s3`): a API precisa de URL pública para `image_url`.
 3. Confira na doc atual do Higgsfield o endpoint/parâmetros do modelo e ajuste `model` em `scenes.json` e, se preciso, `submit()`/`extractVideoUrl()` em `scripts/generate-scenes.ts` (o ID do modelo e a base `HF_API_BASE` no exemplo são **suposições** a validar).
 4. Rode:
@@ -52,3 +52,6 @@ As 12 cenas de `scenes.json` foram geradas com `grok_video_v15_lite` (16:9 / 1:1
 - Sem imagem de referência: as lâminas são genéricas, não as peças reais da JH Facas. Para trocar: gere de novo com fotos reais, salve em `.cache/dl/<id>.mp4` e rode o ingest.
 - 480p é baixa resolução para telas grandes; o hero é a melhor candidata a regerar em 720p/1080p.
 - `public/media` tem ~33 MB (keyframe em todo frame). Em produção, sirva de CDN e use `NEXT_PUBLIC_MANIFEST_URL`.
+
+## Referência atual (faca serrilhada)
+As cenas de hero, processo (tratamento térmico, retífica, afiação, inspeção) e produtos foram regeradas com `grok_video_v15_lite` (imagem→vídeo, 480p, 4 s) usando as fotos de `assets/ref/serrated_*.jpg` como primeiro frame. Rode `FFMPEG=... FFPROBE=... TRIM=0.5 node scripts/ingest-local.mjs` (TRIM corta o fundo branco inicial). As cenas `raw_steel` e `app_*` (papel/madeira/plástico) ainda são as antigas, genéricas.

@@ -1,12 +1,12 @@
-// TODO: substituir pelas categorias reais.
+// Referência dos produtos: facas serrilhadas para corte de fita (máquinas de embalagem). Ajuste nomes/medidas reais.
 export type Product = { slug: string; name: string; short: string; scene: string; details: string[] };
 export const products: Product[] = [
-  { slug: "facas-circulares", name: "Facas circulares", short: "Slitters para corte de bobinas.", scene: "prod_circular",
-    details: ["Aços ferramenta temperados", "Sob desenho ou amostra", "Afiação e recuperação"] },
-  { slug: "facas-picadores", name: "Facas para picadores", short: "Alta resistência ao impacto e desgaste.", scene: "prod_chipper",
-    details: ["Madeira e biomassa", "Tratamento térmico controlado", "Reposição programada"] },
-  { slug: "guilhotinas", name: "Facas para guilhotina", short: "Corte reto, longa vida útil.", scene: "prod_guillotine",
-    details: ["Papel, plástico e metal leve", "Retífica de precisão", "Medidas especiais"] },
-  { slug: "sob-medida", name: "Fabricação sob medida", short: "Do desenho técnico à lâmina pronta.", scene: "",
+  { slug: "facas-serrilhadas", name: "Facas serrilhadas", short: "Dentes uniformes para corte limpo de fita e filme.", scene: "prod_serrated",
+    details: ["Máquinas de embalagem e fitadeiras", "Dentes afiados e uniformes", "Sob desenho ou amostra"] },
+  { slug: "dentes-de-precisao", name: "Dentes de precisão", short: "Passo fino e fio espelhado em cada dente.", scene: "prod_detail",
+    details: ["Passo e altura do dente sob medida", "Retífica de precisão", "Afiação e recuperação"] },
+  { slug: "facas-com-furos", name: "Facas com furos de fixação", short: "Furação e perfil conforme a sua máquina.", scene: "prod_back",
+    details: ["Furos, rasgos e ganchos", "Aço temperado", "Reposição programada"] },
+  { slug: "sob-medida", name: "Fabricação sob medida", short: "Do desenho técnico à faca pronta.", scene: "",
     details: ["Envie desenho ou amostra", "Protótipo e lote", "Certificado de inspeção"] },
 ];

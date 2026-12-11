@@ -25,6 +25,10 @@ h1, h2, h3 { @apply font-display uppercase tracking-tight text-white; }
   15% { opacity: 1; }
   100% { opacity: 0; transform: translate(26px, var(--dy, 0px)) scale(.2); }
 }
+@keyframes blade-sway { 0%,100% { transform: rotate(-14deg); } 50% { transform: rotate(-4deg) translateY(-2%); } }
+@keyframes blade-sway-rev { 0%,100% { transform: rotate(14deg); } 50% { transform: rotate(4deg) translateY(-2%); } }
+.blade-sway { animation: blade-sway 6s ease-in-out infinite; }
+.blade-sway-rev { animation: blade-sway-rev 7s ease-in-out infinite; }
 .blade-spin { animation: blade-rot 9s linear infinite; }
 .blade-spin-rev { animation: blade-rot-rev 12s linear infinite; }
 .blade-glow {

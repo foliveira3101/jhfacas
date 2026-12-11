@@ -34,7 +34,7 @@ export default function Contact() {
         <Field label="Telefone / WhatsApp" name="telefone" type="tel" required autoComplete="tel" />
         <label className="block"><span className="mb-1 block text-sm">Segmento</span>
           <select name="segmento" className={fieldCls} defaultValue=""><option value="" disabled>Selecione</option>{segments.map((s) => <option key={s.id}>{s.label}</option>)}<option>Outro</option></select></label>
-        <Field label="Tipo de faca" name="tipo" placeholder="Circular, picador, guilhotina…" />
+        <Field label="Tipo de faca" name="tipo" placeholder="Serrilhada para fita, com furos, sob medida…" />
         <Field label="Medidas (mm)" name="medidas" placeholder="Ø, espessura, comprimento" />
         <Field label="Quantidade" name="quantidade" type="number" min={1} />
         <label className="block sm:col-span-2"><span className="mb-1 block text-sm">Detalhes</span><textarea name="mensagem" rows={4} className={fieldCls} /></label>

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T23:32:48.797Z",
+  "generatedAt": "2026-12-11T00:05:25.116Z",
   "source": "higgsfield-mcp",
   "scenes": {
     "hero_blade": {
@@ -9,7 +9,7 @@
         "webm": "/media/hero_blade/desktop.webm"
       },
       "poster": "/media/hero_blade/poster.webp",
-      "duration": 4.041667,
+      "duration": 3.542,
       "fps": 24,
       "frames": {
         "pattern": "/media/hero_blade/frames/f_%04d.webp",
@@ -35,7 +35,7 @@
         "webm": "/media/heat_treatment/desktop.webm"
       },
       "poster": "/media/heat_treatment/poster.webp",
-      "duration": 4.041667,
+      "duration": 3.542,
       "fps": 24,
       "frames": {
         "pattern": "/media/heat_treatment/frames/f_%04d.webp",
@@ -48,7 +48,7 @@
         "webm": "/media/grinding/desktop.webm"
       },
       "poster": "/media/grinding/poster.webp",
-      "duration": 4.041667,
+      "duration": 3.542,
       "fps": 24,
       "frames": {
         "pattern": "/media/grinding/frames/f_%04d.webp",
@@ -61,7 +61,7 @@
         "webm": "/media/sharpening/desktop.webm"
       },
       "poster": "/media/sharpening/poster.webp",
-      "duration": 4.041667,
+      "duration": 3.542,
       "fps": 24,
       "frames": {
         "pattern": "/media/sharpening/frames/f_%04d.webp",
@@ -74,7 +74,7 @@
         "webm": "/media/inspection/desktop.webm"
       },
       "poster": "/media/inspection/poster.webp",
-      "duration": 4.041667,
+      "duration": 3.542,
       "fps": 24,
       "frames": {
         "pattern": "/media/inspection/frames/f_%04d.webp",
@@ -108,31 +108,31 @@
       "duration": 4.041667,
       "fps": 24
     },
-    "prod_circular": {
+    "prod_serrated": {
       "video": {
-        "mp4": "/media/prod_circular/desktop.mp4",
-        "webm": "/media/prod_circular/desktop.webm"
+        "mp4": "/media/prod_serrated/desktop.mp4",
+        "webm": "/media/prod_serrated/desktop.webm"
       },
-      "poster": "/media/prod_circular/poster.webp",
-      "duration": 4.041667,
+      "poster": "/media/prod_serrated/poster.webp",
+      "duration": 3.542,
       "fps": 24
     },
-    "prod_chipper": {
+    "prod_detail": {
       "video": {
-        "mp4": "/media/prod_chipper/desktop.mp4",
-        "webm": "/media/prod_chipper/desktop.webm"
+        "mp4": "/media/prod_detail/desktop.mp4",
+        "webm": "/media/prod_detail/desktop.webm"
       },
-      "poster": "/media/prod_chipper/poster.webp",
-      "duration": 4.041667,
+      "poster": "/media/prod_detail/poster.webp",
+      "duration": 3.542,
       "fps": 24
     },
-    "prod_guillotine": {
+    "prod_back": {
       "video": {
-        "mp4": "/media/prod_guillotine/desktop.mp4",
-        "webm": "/media/prod_guillotine/desktop.webm"
+        "mp4": "/media/prod_back/desktop.mp4",
+        "webm": "/media/prod_back/desktop.webm"
       },
-      "poster": "/media/prod_guillotine/poster.webp",
-      "duration": 4.041667,
+      "poster": "/media/prod_back/poster.webp",
+      "duration": 3.542,
       "fps": 24
     }
   }

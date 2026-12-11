@@ -1,31 +1,99 @@
 {
-  "styleSuffix": "cinematic macro product shot, dark graphite studio, cold rim light on brushed steel, shallow depth of field, slow controlled camera, photorealistic, no text, no logos",
-  "defaults": { "model": "kling-video/v2.1/pro/image-to-video", "duration": 5, "seed": 42, "aspects": ["16:9", "9:16"] },
+  "styleSuffix": "cinematic macro product shot of a serrated industrial tape-cutting knife for packaging machines, dark graphite studio, cold rim light on brushed steel, photorealistic, no text, no logos",
+  "defaults": {
+    "model": "grok_video_v15_lite",
+    "duration": 5,
+    "seed": 42,
+    "aspects": [
+      "16:9",
+      "9:16"
+    ]
+  },
   "scenes": [
-    { "id": "hero_blade", "section": "hero", "kind": "frames", "frames": 90,
-      "reference": "assets/ref/hero_blade.jpg",
-      "prompt": "An industrial steel blade emerges from darkness and slowly rotates, a thin line of light travels along the razor edge" },
-    { "id": "raw_steel", "section": "process", "reference": "assets/ref/raw_steel.jpg",
-      "prompt": "Raw steel bar on a workshop table, dust particles in a light beam, slow push-in" },
-    { "id": "heat_treatment", "section": "process", "continueFrom": "raw_steel",
-      "prompt": "Steel blade glowing orange inside a furnace, heat shimmer, slow dolly out" },
-    { "id": "grinding", "section": "process", "continueFrom": "heat_treatment",
-      "prompt": "Precision grinding wheel shaping a long industrial blade, sparks flying in slow motion" },
-    { "id": "sharpening", "section": "process", "continueFrom": "grinding",
-      "prompt": "Close macro of an edge being sharpened, mirror finish appearing" },
-    { "id": "inspection", "section": "process", "continueFrom": "sharpening",
-      "prompt": "Precision caliper measuring a finished industrial blade under cool inspection light" },
-    { "id": "app_paper", "section": "segments", "reference": "assets/ref/circular_knife.jpg",
-      "prompt": "Industrial circular knife slicing through a paper roll in slow motion" },
-    { "id": "app_wood", "section": "segments", "reference": "assets/ref/chipper_knife.jpg",
-      "prompt": "Industrial chipper knife slicing through wood chips in slow motion" },
-    { "id": "app_plastic", "section": "segments", "reference": "assets/ref/circular_knife.jpg",
-      "prompt": "Industrial circular knife slicing through plastic film in slow motion" },
-    { "id": "prod_circular", "section": "products", "reference": "assets/ref/circular_knife.jpg", "duration": 4,
-      "prompt": "Circular industrial knife rotating slowly on a turntable, seamless loop" },
-    { "id": "prod_chipper", "section": "products", "reference": "assets/ref/chipper_knife.jpg", "duration": 4,
-      "prompt": "Long chipper knife rotating slowly on a turntable, seamless loop" },
-    { "id": "prod_guillotine", "section": "products", "reference": "assets/ref/guillotine_knife.jpg", "duration": 4,
-      "prompt": "Guillotine blade rotating slowly on a turntable, seamless loop" }
+    {
+      "id": "hero_blade",
+      "section": "hero",
+      "kind": "frames",
+      "frames": 90,
+      "reference": "assets/ref/serrated_full.jpg",
+      "prompt": "The serrated industrial tape-cutting knife slowly rotates in a dark graphite studio, a thin line of cold light travels along its sharp saw-tooth edge, slow camera push-in"
+    },
+    {
+      "id": "raw_steel",
+      "section": "process",
+      "reference": "assets/ref/raw_steel.jpg",
+      "prompt": "Raw steel bar on a workshop table, dust particles in a light beam, slow push-in"
+    },
+    {
+      "id": "heat_treatment",
+      "section": "process",
+      "prompt": "The serrated knife glows orange from heat during heat treatment, heat shimmer around the steel, slow dolly out, dark furnace",
+      "reference": "assets/ref/serrated_full.jpg",
+      "kind": "frames",
+      "frames": 97
+    },
+    {
+      "id": "grinding",
+      "section": "process",
+      "prompt": "A precision grinding wheel shapes the saw-tooth edge of the serrated knife, bright sparks flying in slow motion, dark workshop",
+      "reference": "assets/ref/serrated_detail.jpg",
+      "kind": "frames",
+      "frames": 97
+    },
+    {
+      "id": "sharpening",
+      "section": "process",
+      "prompt": "Extreme macro of the teeth of the serrated knife being sharpened, mirror finish and tiny metal glints appearing on each tooth tip",
+      "reference": "assets/ref/serrated_detail.jpg",
+      "kind": "frames",
+      "frames": 97
+    },
+    {
+      "id": "inspection",
+      "section": "process",
+      "prompt": "A precision caliper measures the finished serrated knife under cool inspection light, slow camera glide along the teeth",
+      "reference": "assets/ref/serrated_full.jpg",
+      "kind": "frames",
+      "frames": 97
+    },
+    {
+      "id": "app_paper",
+      "section": "segments",
+      "reference": "assets/ref/circular_knife.jpg",
+      "prompt": "Industrial circular knife slicing through a paper roll in slow motion"
+    },
+    {
+      "id": "app_wood",
+      "section": "segments",
+      "reference": "assets/ref/chipper_knife.jpg",
+      "prompt": "Industrial chipper knife slicing through wood chips in slow motion"
+    },
+    {
+      "id": "app_plastic",
+      "section": "segments",
+      "reference": "assets/ref/circular_knife.jpg",
+      "prompt": "Industrial circular knife slicing through plastic film in slow motion"
+    },
+    {
+      "id": "prod_serrated",
+      "section": "products",
+      "reference": "assets/ref/serrated_full.jpg",
+      "duration": 4,
+      "prompt": "The serrated knife rotates slowly on a turntable, studio light glinting on every tooth, seamless loop"
+    },
+    {
+      "id": "prod_detail",
+      "section": "products",
+      "reference": "assets/ref/serrated_detail.jpg",
+      "duration": 4,
+      "prompt": "Macro close-up, camera gliding slowly along the saw-tooth edge, cold rim light, shallow depth of field"
+    },
+    {
+      "id": "prod_back",
+      "section": "products",
+      "reference": "assets/ref/serrated_back.jpg",
+      "duration": 4,
+      "prompt": "The steel knife with three mounting holes rotates slowly on a turntable, brushed steel catching light, seamless loop"
+    }
   ]
 }
